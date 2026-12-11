@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="cAAnrHkv0km4PINweWkf">
+    <mxGraphModel dx="2159" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-19" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="-6TVCJm8sbTFHj7u-6NU-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="410" width="975" x="515" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="440" width="810" x="970" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-20" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="-6TVCJm8sbTFHj7u-6NU-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="440" width="940" x="-100" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-21" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1340" y="360" />
+            </Array>
+            <mxPoint x="1350" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-1" connectable="0" parent="-6TVCJm8sbTFHj7u-6NU-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="user manual notetaking" vertex="1">
+          <mxGeometry relative="1" x="-0.35" y="-1" as="geometry">
+            <mxPoint x="37" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Paper journal" vertex="1">
+          <mxGeometry height="60" width="120" x="1010" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=48;" value="Fitness System Map" vertex="1">
+          <mxGeometry height="30" width="530" x="610" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="-6TVCJm8sbTFHj7u-6NU-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1520" y="360" />
+              <mxPoint x="1520" y="450" />
+            </Array>
+            <mxPoint x="1460" y="360" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Live Workout Sessions: &lt;span style=&quot;font-weight: normal;&quot;&gt;Rapid user experience; low-friction data collection&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="220" x="1295" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Planning / Prep: I&lt;span style=&quot;font-weight: normal;&quot;&gt;ntentional, slow, thoughtful, deliberate&lt;/span&gt;." vertex="1">
+          <mxGeometry height="30" width="220" x="230" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-27" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="-6TVCJm8sbTFHj7u-6NU-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;fontStyle=1" value="&quot;Healthy&quot; Gemini Notebook (trained on sources)" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Goal Statements" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Historical data" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-18" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="-6TVCJm8sbTFHj7u-6NU-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-11" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Exercise Plan: &lt;br&gt;&lt;br&gt;12-Week Strength Regimen&lt;br&gt;&lt;br&gt;Long-term goal statements &amp;amp; recommendations based on inputs.&lt;br&gt;&lt;br&gt;Defines tracking data headers / confirms updates/changes from previous plans." vertex="1">
+          <mxGeometry height="240" width="150" x="365" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Inputs&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="170" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Output&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="410" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-16" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.033;entryY=0.633;entryDx=0;entryDy=0;entryPerimeter=0;" target="-6TVCJm8sbTFHj7u-6NU-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-15" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;rotation=-180;" value="" vertex="1">
+          <mxGeometry height="200" width="50" x="60" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-17" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;fontStyle=1" value="Master Spreadsheet Headers / Endpoints in .csv. Applied in Google Sheets.&lt;br&gt;&lt;br&gt;Serves as master data repository to combine various data sources pertaining to exercises." vertex="1">
+          <mxGeometry height="240" width="120" x="610" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Output&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="640" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-4" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1GD2tcpSVICjN1j0Ww2i-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-6" connectable="0" parent="1GD2tcpSVICjN1j0Ww2i-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="User runs after workouts" vertex="1">
+          <mxGeometry relative="1" x="-0.0714" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Apple Watch Biometric data" vertex="1">
+          <mxGeometry height="60" width="120" x="1010" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-23" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;fontStyle=1" value="Master Spreadsheet Headers / Endpoints in .csv. Applied in Google Sheets.&lt;br&gt;&lt;br&gt;Serves as master data repository to combine various data sources pertaining to exercises." vertex="1">
+          <mxGeometry height="240" width="120" x="1580" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Curated Sources RAG Library" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="-6TVCJm8sbTFHj7u-6NU-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;fontStyle=1" value="&quot;Healthy&quot; Gemini Notebook (trained on sources)" vertex="1">
+          <mxGeometry height="50" width="410" x="995" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-5" edge="1" parent="1" source="1GD2tcpSVICjN1j0Ww2i-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="-6TVCJm8sbTFHj7u-6NU-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1520" y="530" />
+              <mxPoint x="1520" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-3" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;fontStyle=1" value="Apple Fitness Screenshot OCR Transcriber &amp;amp; Exporter Tool" vertex="1">
+          <mxGeometry height="80" width="190" x="1290" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Analysis, Refinement, Reflection, Coaching: &lt;span style=&quot;font-weight: normal;&quot;&gt;Ongoing, periodic, iterative.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="350" x="825" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-8" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;fontStyle=1" value="Master Spreadsheet Headers / Endpoints in .csv. Applied in Google Sheets.&lt;br&gt;&lt;br&gt;Serves as master data repository to combine various data sources pertaining to exercises." vertex="1">
+          <mxGeometry height="240" width="120" x="798" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-10" edge="1" parent="1" source="1GD2tcpSVICjN1j0Ww2i-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1GD2tcpSVICjN1j0Ww2i-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-9" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#b1ddf0;strokeColor=#10739e;fontStyle=1" value="(TBD) Exercise row deduplicator (there will be an entry from Google Form, and another row from Apple Health parser. There will be columns on the same row where these should ultimately go. Same exercise, but merge 2 different data sets into 1 master sheet row." vertex="1">
+          <mxGeometry height="240" width="175" x="555" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="User&#39;s inquiries / research requests within Source library" vertex="1">
+          <mxGeometry height="60" width="120" x="995" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Longitudinal analysis" vertex="1">
+          <mxGeometry height="60" width="120" x="995" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Goal Setting / Dashboards / Reporting" vertex="1">
+          <mxGeometry height="60" width="120" x="1145" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Motivational Voice" vertex="1">
+          <mxGeometry height="60" width="120" x="1145" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Smart updater for master spreadsheet headers, Google Form updates, etc." vertex="1">
+          <mxGeometry height="60" width="120" x="1285" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-16" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;&quot;&gt;Google Form&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="1340" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="1GD2tcpSVICjN1j0Ww2i-18" edge="1" parent="1" source="-6TVCJm8sbTFHj7u-6NU-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.704;entryY=0.007;entryDx=0;entryDy=0;entryPerimeter=0;" target="-6TVCJm8sbTFHj7u-6NU-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

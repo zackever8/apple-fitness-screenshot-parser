@@ -1,0 +1,6 @@
+{
+  "name": "Apple Health Bridge",
+  "description": "1. Take screenshot(s) of your Apple Fitness session data. 2. Upload screenshot(s) here. 3. Submit to Google Sheet via Google Form bridge, or copy/download data directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
